@@ -1972,6 +1972,10 @@ footer { background: var(--dark); margin-top: 80px; }
 <div class="toast" id="toast"></div>
 
 <script>
+// Move footer to the end of the body so it renders after all pages
+const footerEl = document.querySelector("footer");
+if (footerEl) document.body.appendChild(footerEl);
+
 // ══════════════════════════════════════
 // IMAGE FALLBACK HELPER
 // ══════════════════════════════════════
