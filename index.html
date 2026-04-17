@@ -824,19 +824,9 @@ footer { background: var(--dark); margin-top: 80px; }
           <div class="cat-page-info"><h3>Audio</h3><p>Headphones, Earbuds & Speakers</p></div>
           <svg class="cat-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
         </div>
-        <div class="cat-page-card" onclick="showCatProducts('cameras','📷 Cameras')">
-          <div class="cat-page-icon">📷</div>
-          <div class="cat-page-info"><h3>Cameras</h3><p>DSLRs, Mirrorless & Action Cameras</p></div>
-          <svg class="cat-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </div>
         <div class="cat-page-card" onclick="showCatProducts('gaming','🎮 Gaming')">
           <div class="cat-page-icon">🎮</div>
           <div class="cat-page-info"><h3>Gaming</h3><p>Consoles, Controllers & Gaming Gear</p></div>
-          <svg class="cat-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </div>
-        <div class="cat-page-card" onclick="showCatProducts('wearables','⌚ Wearables')">
-          <div class="cat-page-icon">⌚</div>
-          <div class="cat-page-info"><h3>Wearables</h3><p>Smartwatches, Bands & Smart Glasses</p></div>
           <svg class="cat-arr" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
         </div>
         <div class="cat-page-card" onclick="showCatProducts('networking','📡 Networking')">
@@ -1990,16 +1980,17 @@ function imgFallback(img, emoji) {
 const PRODUCTS = [
   { id:1,  cat:'laptops',     brand:'Apple',   name:'MacBook Pro 14" M3 Pro', e:'💻', img:'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&q=80', price:189999, og:209999, stars:'★★★★★', rev:2841, vars:{Storage:['512GB','1TB'],Color:['#C0C0C0','#1C1C1E','#D4AF37']} },
   { id:2,  cat:'laptops',     brand:'Dell',    name:'XPS 15 OLED Touch — RTX 4060', e:'💻', img:'https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400&q=80', price:134999, og:164999, stars:'★★★★★', rev:1192, vars:{RAM:['16GB','32GB'],Storage:['512GB','1TB']} },
-  { id:3,  cat:'phones',      brand:'Samsung', name:'Galaxy S24 Ultra 5G', e:'📱', img:'https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&q=80', price:109999, og:134999, stars:'★★★★★', rev:4470, vars:{Storage:['256GB','512GB'],Color:['#1C1C1E','#A0785A','#5B5EA6']} },
-  { id:4,  cat:'audio',       brand:'Sony',    name:'WH-1000XM5 Wireless ANC', e:'🎧', img:'https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&q=80', price:24999, og:34990, stars:'★★★★★', rev:6231, vars:{Color:['#1C1C1E','#D4B896']} },
   { id:5,  cat:'components',  brand:'NVIDIA',  name:'GeForce RTX 4070 Ti SUPER', e:'🎮', img:'https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&q=80', price:79999, og:94999, stars:'★★★★★', rev:872, vars:{} },
   { id:6,  cat:'peripherals', brand:'Logitech',name:'MX Keys S + MX Master 3S Combo', e:'⌨️', img:'https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&q=80', price:18999, og:24990, stars:'★★★★☆', rev:1543, vars:{Color:['#2D2D2D','#F5F5F0']} },
-  { id:7,  cat:'cameras',     brand:'Sony',    name:'Alpha 7C II Mirrorless Kit', e:'📷', img:'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&q=80', price:214999, og:249999, stars:'★★★★★', rev:312, vars:{} },
-  { id:8,  cat:'wearables',   brand:'Apple',   name:'Apple Watch Ultra 2', e:'⌚', img:'https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400&q=80', price:89999, og:99900, stars:'★★★★★', rev:1891, vars:{Band:['Alpine Loop','Trail Loop','Ocean Band']} },
+  
   { id:9,  cat:'laptops',     brand:'ASUS',    name:'ROG Zephyrus G16 RTX 4080', e:'💻', img:'https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400&q=80', price:224999, og:249999, stars:'★★★★★', rev:641, vars:{RAM:['32GB','64GB']} },
-  { id:10, cat:'audio',       brand:'Bose',    name:'QuietComfort Ultra Earbuds', e:'🎵', img:'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&q=80', price:26990, og:31990, stars:'★★★★☆', rev:2108, vars:{Color:['#1C1C1E','#F5F5F0','#5B5EA6']} },
-  { id:11, cat:'phones',      brand:'OnePlus', name:'12 Pro 5G 16GB/512GB', e:'📱', img:'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&q=80', price:69999, og:84999, stars:'★★★★☆', rev:3299, vars:{Color:['#2D2D2D','#1A6B5A']} },
   { id:12, cat:'networking',  brand:'ASUS',    name:'ROG Rapture GT-BE98 Wi-Fi 7', e:'📡', img:'https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=400&q=80', price:44999, og:54999, stars:'★★★★☆', rev:289, vars:{} },
+  { id:13, cat:'monitors',    brand:'LG',      name:'UltraGear 27" 4K OLED 144Hz', e:'🖥️', img:'https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&q=80', price:74999, og:89999, stars:'★★★★★', rev:1024, vars:{} },
+  { id:14, cat:'ram',         brand:'Corsair', name:'Vengeance RGB DDR5 32GB 6000MHz', e:'🧩', img:'https://images.unsplash.com/photo-1591489378430-ef2f4c626b35?w=400&q=80', price:12999, og:16999, stars:'★★★★☆', rev:743, vars:{Capacity:['16GB','32GB','64GB']} },
+  { id:15, cat:'processors',  brand:'Intel',   name:'Core i5-14900K 24-Core Processor', e:'⚙️', img:'https://rukminim2.flixcart.com/image/1166/1166/xif0q/processor/i/e/b/-original-imagngzvgahty8t6.jpeg?q=90', price:46999, og:57999, stars:'★★★★★', rev:589, vars:{} },
+  { id:16, cat:'monitors',    brand:'Samsung', name:'Odyssey G9 49" DQHD Curved 240Hz', e:'🖥️', img:'https://images.unsplash.com/photo-1614624532983-4ce03382d63d?w=400&q=80', price:129999, og:149999, stars:'★★★★★', rev:412, vars:{} },
+  { id:17, cat:'processors',  brand:'AMD',     name:'Ryzen 9 7950X 16-Core Processor', e:'⚙️', img:'https://rukminim2.flixcart.com/image/1920/1920/xif0q/processor/7/y/g/ryzen-9-9900x-amd-original-imah3hdnftuj832b.jpeg?q=90', price:52999, og:64999, stars:'★★★★★', rev:631, vars:{} },
+  { id:18, cat:'ram',         brand:'G.Skill', name:'Trident Z5 RGB DDR5 64GB Kit', e:'🧩', img:'https://images.unsplash.com/photo-1591489378430-ef2f4c626b35?w=400&q=80', price:22999, og:28999, stars:'★★★★☆', rev:318, vars:{Capacity:['32GB','64GB']} },
 ];
 
 let cartItems = [];
@@ -2130,8 +2121,8 @@ function updateAuthUI() {
 // HOME SECTIONS
 // ══════════════════════════════════════
 function renderHomeSections() {
-  // Suggested For You — mix of audio, wearables, phones
-  const suggested = PRODUCTS.filter(p => ['audio','wearables','phones','peripherals'].includes(p.cat));
+  // Suggested For You — PC components: monitor, RAM, processor, GPU, peripherals
+  const suggested = PRODUCTS.filter(p => ['monitors','ram','processors','components','peripherals'].includes(p.cat));
   renderHorizontalRow('suggestedRow', suggested);
 
   // Spotlight
@@ -2353,7 +2344,7 @@ function renderCart() {
   container.innerHTML = `<div class="cart-header"><h3 id="cartCount">${total} item${total!==1?'s':''}</h3><span style="font-size:13px;color:var(--muted);">All items are in stock</span></div>` +
     cartItems.map((p, idx) => `
     <div class="cart-item" data-idx="${idx}">
-      <div class="cart-thumb">${p.e}</div>
+      <div class="cart-thumb" style="padding:0;overflow:hidden;">${p.img ? `<img src="${p.img}" alt="${p.name}" style="width:100%;height:100%;object-fit:contain;padding:6px;" onerror="this.parentElement.innerHTML='${p.e}'">` : p.e}</div>
       <div class="cart-info">
         <div class="cart-brand">${p.brand}</div>
         <div class="cart-name">${p.name}</div>
